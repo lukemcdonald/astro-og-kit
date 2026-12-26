@@ -27,22 +27,22 @@ if (kit && import.meta.env.DEV && !Astro.isPrerendered && !image) {
 }
 ---
 
-{tags.map((tag) => <meta {...tag} />)}
-{
-  carry && (
-    <meta
-      name="astro-og-kit"
-      content={encodeRecord({
-        colors,
-        data,
-        footer,
-        heading,
-        logo,
-        pathname: path,
-        photo,
-        template,
-        title: input.title,
-      })}
-    />
-  )
-}
+{tags.map((tag) => (
+  <meta {...tag} />
+))}
+{carry && (
+  <meta
+    name="astro-og-kit"
+    content={encodeRecord({
+      colors,
+      data,
+      footer,
+      heading,
+      logo,
+      pathname: path,
+      photo,
+      template,
+      title: input.title,
+    })}
+  />
+)}
