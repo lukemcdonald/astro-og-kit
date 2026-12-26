@@ -1,0 +1,32 @@
+version: 2
+updates:
+  - commit-message:
+      prefix: chore
+    directory: /
+    groups:
+      actions:
+        patterns:
+          - '*'
+    package-ecosystem: github-actions
+    schedule:
+      interval: weekly
+
+  - commit-message:
+      prefix: fix
+    directory: /
+    groups:
+      deps-minor-and-patch:
+        applies-to: version-updates
+        dependency-type: production
+        update-types:
+          - minor
+          - patch
+      dev-deps-minor-and-patch:
+        applies-to: version-updates
+        dependency-type: development
+        update-types:
+          - minor
+          - patch
+    package-ecosystem: npm
+    schedule:
+      interval: weekly
