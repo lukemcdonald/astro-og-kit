@@ -117,7 +117,7 @@ export type OgTemplateName = 'cover' | 'split'
 
 export type OgTemplateOption = OgTemplateName | OgTemplate
 
-/** Site-wide options. Flat; Brand / Layout / Build are README groups, not nested keys. */
+/** Site-wide options. All keys are flat, not nested in groups. */
 export type OgConfig = {
   colors?: OgColors
   /** Family plus TTF/OTF files. Required; resvg needs a font file to draw text. */
