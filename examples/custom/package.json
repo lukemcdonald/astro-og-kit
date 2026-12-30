@@ -7,7 +7,7 @@
     "build": "astro build"
   },
   "dependencies": {
-    "astro": "^7.5.3",
-    "astro-og-kit": "*"
+    "@thelukemcdonald/astro-og-kit": "*",
+    "astro": "^7.5.3"
   }
 }

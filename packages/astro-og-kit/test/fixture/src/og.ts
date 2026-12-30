@@ -1,4 +1,4 @@
-import { defineOg } from 'astro-og-kit'
+import { defineOg } from '@thelukemcdonald/astro-og-kit'
 import { fileURLToPath } from 'node:url'
 
 const font = fileURLToPath(

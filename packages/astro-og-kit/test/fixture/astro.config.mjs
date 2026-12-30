@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config'
 
-import ogKit from 'astro-og-kit/integration'
+import ogKit from '@thelukemcdonald/astro-og-kit/integration'
 
 import { og } from './src/og.ts'
 

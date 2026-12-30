@@ -1,4 +1,4 @@
-# astro-og-kit
+# @thelukemcdonald/astro-og-kit
 
 > [!WARNING]
 > **Experimental.** 0.x releases. The API may change in any release
@@ -10,7 +10,7 @@ Build-time Open Graph images for Astro. SVG templates, rendered to PNG with
 ## Install
 
 ```sh
-npm i astro-og-kit
+npm i @thelukemcdonald/astro-og-kit
 ```
 
 ## Quick start
@@ -18,7 +18,7 @@ npm i astro-og-kit
 **1.** `src/og.ts` — `font` is the only required key:
 
 ```ts
-import { defineOg } from 'astro-og-kit'
+import { defineOg } from '@thelukemcdonald/astro-og-kit'
 
 export const og = defineOg({
   font: { family: 'Inter', files: ['src/assets/Inter.ttf'] },
@@ -28,7 +28,7 @@ export const og = defineOg({
 **2.** `astro.config.mjs`:
 
 ```js
-import ogKit from 'astro-og-kit/integration'
+import ogKit from '@thelukemcdonald/astro-og-kit/integration'
 import { defineConfig } from 'astro/config'
 import { og } from './src/og'
 
@@ -42,7 +42,7 @@ export default defineConfig({
 
 ```astro
 ---
-import OgMeta from 'astro-og-kit/OgMeta.astro'
+import OgMeta from '@thelukemcdonald/astro-og-kit/OgMeta.astro'
 ---
 
 <OgMeta title={title} />
@@ -90,7 +90,7 @@ export const og = defineOg({
 Title on the left, photo (if any) in a panel on the right.
 
 ```ts
-import { defineOg, split } from 'astro-og-kit'
+import { defineOg, split } from '@thelukemcdonald/astro-og-kit'
 
 export const og = defineOg({
   font: { family: 'Inter', files: ['src/assets/Inter.ttf'] },
@@ -105,7 +105,7 @@ export const og = defineOg({
 Full-bleed photo behind the title, with a tinted overlay.
 
 ```ts
-import { cover, defineOg } from 'astro-og-kit'
+import { cover, defineOg } from '@thelukemcdonald/astro-og-kit'
 
 export const og = defineOg({
   font: { family: 'Inter', files: ['src/assets/Inter.ttf'] },
@@ -124,7 +124,7 @@ Options: `size`, `lineHeight`, `maxWidth`, `maxLines`, `accentBar`, and
 <td>
 
 ```ts
-import { defineOg, svg, type OgTemplate } from 'astro-og-kit'
+import { defineOg, svg, type OgTemplate } from '@thelukemcdonald/astro-og-kit'
 
 const card: OgTemplate = ({ colors, font, height, logo, page, width }) => svg`
   <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
@@ -172,7 +172,7 @@ turns the cache off.
 ## Full config
 
 ```ts
-import { defineOg, split } from 'astro-og-kit'
+import { defineOg, split } from '@thelukemcdonald/astro-og-kit'
 
 const colors = {
   accent: '#c6c6bd',

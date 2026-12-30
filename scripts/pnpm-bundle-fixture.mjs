@@ -16,8 +16,8 @@ try {
     'package.json',
     `${JSON.stringify({
       dependencies: {
+        '@thelukemcdonald/astro-og-kit': `file:${join(root, 'packages/astro-og-kit')}`,
         astro: '^7.4.0',
-        'astro-og-kit': `file:${join(root, 'packages/astro-og-kit')}`,
         sharp: '^0.35.4',
       },
       name: 'og-kit-pnpm-fixture',
@@ -37,12 +37,12 @@ try {
   )
   write(
     'src/og.ts',
-    `import { defineOg } from 'astro-og-kit'\nexport const og = defineOg({ font: { family: 'Inter', files: ['src/assets/Inter-SemiBold.ttf'] }, output: { cache: false } })\n`,
+    `import { defineOg } from '@thelukemcdonald/astro-og-kit'\nexport const og = defineOg({ font: { family: 'Inter', files: ['src/assets/Inter-SemiBold.ttf'] }, output: { cache: false } })\n`,
   )
   write(
     'src/pages/index.astro',
     `---
-import OgMeta from 'astro-og-kit/OgMeta.astro'
+import OgMeta from '@thelukemcdonald/astro-og-kit/OgMeta.astro'
 import { og } from '../og'
 ---
 <html><head><OgMeta og={og} title="Home" /></head></html>

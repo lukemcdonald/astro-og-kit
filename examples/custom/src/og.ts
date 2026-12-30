@@ -1,4 +1,4 @@
-import { defineOg, svg, type OgTemplate } from 'astro-og-kit'
+import { defineOg, svg, type OgTemplate } from '@thelukemcdonald/astro-og-kit'
 
 const card: OgTemplate = ({ colors, font, height, logo, page, width }) => svg`
   <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">

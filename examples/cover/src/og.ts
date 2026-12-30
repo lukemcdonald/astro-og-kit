@@ -1,4 +1,4 @@
-import { cover, defineOg } from 'astro-og-kit'
+import { cover, defineOg } from '@thelukemcdonald/astro-og-kit'
 
 export const og = defineOg({
   font: { family: 'Merriweather', files: ['src/assets/Merriweather-Bold.ttf'] },

@@ -1,4 +1,4 @@
-# astro-og-kit
+# @thelukemcdonald/astro-og-kit
 
 ## 0.4.0
 
