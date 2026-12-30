@@ -17,7 +17,7 @@ const check = process.argv.includes('--check')
 if (check) {
   const current = await readFile(target, 'utf8')
   if (current !== expected) {
-    console.error('packages/astro-og-kit/README.md is out of date. Run npm run docs:readme.')
+    console.error('packages/astro-og-kit/README.md is out of date. Run pnpm docs:readme.')
     process.exit(1)
   }
 } else {

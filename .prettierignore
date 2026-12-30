@@ -1,5 +1,5 @@
 dist
 .astro
 *.svg
-package-lock.json
+pnpm-lock.yaml
 packages/astro-og-kit/README.md

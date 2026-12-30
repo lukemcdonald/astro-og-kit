@@ -15,7 +15,7 @@ const fixture = join(root, 'test/fixture')
 const font = fileURLToPath(new URL('../../../examples/split/src/assets/Inter-SemiBold.ttf', import.meta.url))
 const photo = fileURLToPath(new URL('./fixture/src/assets/photo.jpg', import.meta.url))
 const dist = join(fixture, 'dist')
-const tsc = join(root, '../../node_modules/typescript/bin/tsc')
+const tsc = join(root, 'node_modules/typescript/bin/tsc')
 
 execFileSync(process.execPath, [tsc, '-p', 'tsconfig.build.json'], { cwd: root })
 
