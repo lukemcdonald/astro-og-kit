@@ -25,7 +25,6 @@ try {
       type: 'module',
     })}\n`,
   )
-  write('.npmrc', 'shamefully-hoist=false\n')
   write(
     'astro.config.mjs',
     `import { defineConfig } from 'astro/config'\nexport default defineConfig({ site: 'https://example.com' })\n`,
@@ -54,7 +53,7 @@ import { og } from '../og'
   )
 
   const run = (args) => {
-    const result = spawnSync('npx', ['--yes', 'pnpm@10', ...args], {
+    const result = spawnSync('pnpm', args, {
       cwd: dir,
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', 'pipe'],

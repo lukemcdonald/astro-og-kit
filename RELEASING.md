@@ -5,12 +5,12 @@
 ## Day to day
 
 1. Make your change.
-2. From the repo root, run `npx changeset`. Pick `astro-og-kit`, the bump, and a short summary.
+2. From the repo root, run `pnpm changeset`. Pick `astro-og-kit`, the bump, and a short summary.
 3. Commit the new file in `.changeset/` with the rest of the work and open a PR.
 4. When that PR merges to `main`, GitHub opens or updates a Version PR titled `chore: version packages`.
 5. Merge the Version PR. CI publishes with `changeset publish`.
 
-Docs and CI-only PRs do not need a changeset. If `packages/astro-og-kit/src` changed without one, the required `check` fails. Use `npx changeset --empty` when you touched `src` but it should not release.
+Docs and CI-only PRs do not need a changeset. If `packages/astro-og-kit/src` changed without one, the required `check` fails. Use `pnpm changeset --empty` when you touched `src` but it should not release.
 
 PR titles must be Conventional Commits. `pr-title` stays advisory: the Version PR is opened with `GITHUB_TOKEN`, so that check never runs there and must not be required.
 

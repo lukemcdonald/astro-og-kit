@@ -2,28 +2,28 @@
   "name": "astro-og-kit-monorepo",
   "private": true,
   "type": "module",
-  "workspaces": [
-    "packages/*",
-    "examples/*"
-  ],
   "scripts": {
-    "build": "npm run build -w astro-og-kit",
-    "check": "npm run check -w astro-og-kit",
-    "test": "npm test -w astro-og-kit",
+    "build": "pnpm --filter astro-og-kit build",
+    "check": "pnpm --filter astro-og-kit check",
+    "test": "pnpm --filter astro-og-kit test",
+    "preinstall": "npx only-allow pnpm",
     "format": "prettier --write .",
-    "lint": "prettier --check . && npm run check",
+    "lint": "prettier --check . && pnpm check",
     "docs:check": "node scripts/sync-package-readme.mjs --check",
-    "docs:images": "npm run build && node scripts/readme-images.mjs",
+    "docs:images": "pnpm build && node scripts/readme-images.mjs",
     "docs:readme": "node scripts/sync-package-readme.mjs",
-    "examples": "npm run build && npm run build -w example-cover -w example-split -w example-custom",
-    "test:pnpm-bundle": "npm run build && node scripts/pnpm-bundle-fixture.mjs",
-    "verify": "npm run lint && npm test && npm run docs:check",
+    "examples": "pnpm build && pnpm --filter './examples/*' build",
+    "test:pnpm-bundle": "pnpm build && node scripts/pnpm-bundle-fixture.mjs",
+    "verify": "pnpm lint && pnpm test && pnpm docs:check",
     "changeset": "changeset",
     "release": "node scripts/guard-0x-version.mjs && changeset publish"
   },
   "devDependencies": {
     "@changesets/cli": "^3.2.0",
+    "@resvg/resvg-js": "^2.6.2",
     "prettier": "^3.10.3",
-    "prettier-plugin-astro": "^1.1.2"
-  }
+    "prettier-plugin-astro": "^1.1.2",
+    "sharp": "^0.35.6"
+  },
+  "packageManager": "pnpm@12.31.0"
 }

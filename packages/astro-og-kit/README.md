@@ -60,9 +60,9 @@ Set colors, a logo, a footer, a photo, or a template in `defineOg()`, and overri
 ## Development
 
 ```sh
-npm install
-npm run verify   # format, types, tests
-npm run examples # build the example sites
+pnpm install
+pnpm verify   # format, types, tests
+pnpm examples # build the example sites
 ```
 
 See [RELEASING.md](RELEASING.md) to publish.

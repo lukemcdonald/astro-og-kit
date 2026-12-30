@@ -18,21 +18,20 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with: { fetch-depth: 0 }
+      - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-          registry-url: https://registry.npmjs.org
-      - run: npm install -g npm@^11.5.1 && npm --version
-      - run: npm ci
-      - run: npm run lint
-      - run: npm test
-      - run: npm run build
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm test
+      - run: pnpm build
       - uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         id: changesets
         with:
           commit-message: 'chore: version packages'
           pr-title: 'chore: version packages'
-          publish-script: npm run release
+          publish-script: pnpm run release
       - name: Run required CI on the Version Packages branch
         if: steps.changesets.outputs.pr-number != ''
         env:

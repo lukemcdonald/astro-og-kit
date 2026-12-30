@@ -8,6 +8,6 @@
   },
   "dependencies": {
     "astro": "^7.5.3",
-    "astro-og-kit": "*"
+    "astro-og-kit": "workspace:*"
   }
 }
