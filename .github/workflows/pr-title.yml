@@ -11,4 +11,4 @@ permissions:
   pull-requests: read
 jobs:
   title:
-    uses: lukemcdonald/config/.github/workflows/pr-title.yml@bea3bce74698ef22fd2d698da11a75aa3b26b567
+    uses: lukemcdonald/config/.github/workflows/pr-title.yml@v1
